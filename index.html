@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111b29"><title>31-Day AI Engineer Challenge</title><meta name="description" content="Track 1 practical AI engineering learning and revision workspace."><link rel="stylesheet" href="style.css"></head>
+<body><div class="layout">
+<aside class="sidebar"><div class="brand"><span class="brandmark">&lt;/&gt;</span><div><strong>AI Engineer</strong><small>31-day challenge</small></div></div>
+<div class="navlabel">WORKSPACE</div><nav id="nav"><button data-view="dashboard" class="active"><span>▦</span> Dashboard</button><button data-view="roadmap"><span>☷</span> Daily lessons</button><button data-view="revision"><span>↻</span> Revision queue <b id="navDue">0</b></button><button data-view="library"><span>▤</span> Knowledge base</button></nav>
+<div class="sidebarbottom"><div class="track"><span class="trackdot"></span><div><strong>Track 1</strong><small>Practical engineering + AI theory</small></div></div><button class="backup" id="export">Export backup</button><button class="backup" id="import">Import backup</button><input type="file" id="file" accept="application/json" hidden><p class="local">Saved on this browser</p></div></aside>
+<main><header><div class="breadcrumb">My workspace <span>/</span> <strong id="crumb">Dashboard</strong></div><div class="saved" id="saved"><i></i> All changes saved</div></header><div id="app"></div></main>
+</div><div id="toast" role="status"></div><script src="lessons.js"></script><script src="app.js"></script></body></html>
